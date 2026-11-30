@@ -69,3 +69,5 @@ Using the same seed makes the initial `(a, b)` values reproducible.
 ## Output
 
 The plot includes one line per learning rate, with a legend identifying each alpha. This makes it easy to compare convergence speed and stability across learning rates.
+
+![image_alt](https://github.com/ShadiZd/Learning-Rate-Comparison/blob/33fcda4dd4b4f773eeaf719f38d58915a237e24e/Figure_1.png)
